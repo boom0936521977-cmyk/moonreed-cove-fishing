@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonreed Cove — a cozy fishing game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0e1c2c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh;
+         font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+           box-shadow: 0 18px 60px rgba(0,0,0,.55); touch-action: none; user-select: none; }
+  p { color: #8fb2cc; text-align: center; font-size: 14px; margin: 10px 0 14px; }
+  p b { color: #ffd94c; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p><b>Moonreed Cove</b> — hold <b>SPACE</b> / mouse to cast, strike on the <b>!</b>, hold to reel, release to ease tension.
+     Keys: S shop · J journal · G guide · W waters · H help · M sound · P pause · E end day</p>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
